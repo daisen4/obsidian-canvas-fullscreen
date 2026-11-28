@@ -1,0 +1,10 @@
+{
+  "name": "canvas-fullscreen-tests",
+  "private": true,
+  "scripts": {
+    "test": "node --test fullscreen.test.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

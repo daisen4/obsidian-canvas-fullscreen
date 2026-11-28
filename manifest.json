@@ -1,0 +1,9 @@
+{
+  "id": "canvas-fullscreen",
+  "name": "Canvas Fullscreen",
+  "version": "0.1.0",
+  "minAppVersion": "1.15.1",
+  "description": "Maximize a Canvas or selection inside Obsidian, or show it fullscreen.",
+  "author": "daisen4",
+  "isDesktopOnly": true
+}

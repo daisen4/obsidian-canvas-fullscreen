@@ -1,0 +1,40 @@
+{
+  "nodes": [
+    {
+      "id": "demo-group",
+      "type": "group",
+      "x": 0,
+      "y": 0,
+      "width": 900,
+      "height": 500,
+      "label": "合成デモ：この枠を選択して全画面へ"
+    },
+    {
+      "id": "demo-note",
+      "type": "text",
+      "x": 40,
+      "y": 70,
+      "width": 360,
+      "height": 240,
+      "text": "# 読む\n\n枠やカードを選んで「選択範囲を全画面」。\n\n合成データ。実額ではない。書き戻さないこと。"
+    },
+    {
+      "id": "demo-exit",
+      "type": "text",
+      "x": 480,
+      "y": 70,
+      "width": 360,
+      "height": 240,
+      "text": "# 戻る\n\nEscで元の位置・ズームへ。\n\n「全体を全画面」も試せます。"
+    }
+  ],
+  "edges": [
+    {
+      "id": "demo-edge",
+      "fromNode": "demo-note",
+      "fromSide": "right",
+      "toNode": "demo-exit",
+      "toSide": "left"
+    }
+  ]
+}

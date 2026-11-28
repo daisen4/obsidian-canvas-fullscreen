@@ -1,0 +1,27 @@
+.canvas-fullscreen-trial-active:fullscreen {
+  width: 100vw !important;
+  height: 100vh !important;
+  background: var(--background-primary);
+}
+
+/* Canvas標準ボタンと同じ濃度にし、汎用アイコンの半透明化だけを解除する。 */
+.canvas-fullscreen-trial .canvas-control-item.clickable-icon {
+  --icon-opacity: 1;
+  --icon-opacity-hover: 1;
+}
+
+.canvas-fullscreen-app-active:popover-open {
+  position: fixed !important;
+  inset: auto !important;
+  left: var(--canvas-fullscreen-app-left) !important;
+  top: var(--canvas-fullscreen-app-top) !important;
+  width: var(--canvas-fullscreen-app-width) !important;
+  height: var(--canvas-fullscreen-app-height) !important;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  border: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background: var(--background-primary);
+}
