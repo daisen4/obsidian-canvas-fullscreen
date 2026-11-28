@@ -4,7 +4,7 @@ Maximize an entire Canvas, or selected groups and cards, inside Obsidian or in f
 
 ## Status
 
-This is an unreleased 0.1.0 candidate. It has not been submitted to the community directory. The core operations of this display-mode revision were manually checked on macOS with Obsidian 1.15.1. This is not a claim that every environment or edge case has been tested.
+Version 0.1.0 is experimental. This plugin has not been submitted to the community directory. The core operations of this display-mode revision were manually checked on macOS with Obsidian 1.15.1. This is not a claim that every environment or edge case has been tested.
 
 ## Usage
 
