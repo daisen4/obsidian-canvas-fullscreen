@@ -4,7 +4,7 @@ Maximize an entire Canvas, or selected groups and cards, inside Obsidian or in f
 
 ## Status
 
-Version 0.1.0 is experimental. This plugin has not been submitted to the community directory. The core operations of this display-mode revision were manually checked on macOS with Obsidian 1.15.1. This is not a claim that every environment or edge case has been tested.
+This plugin is experimental. A draft entry has been submitted to the community directory. It is not yet listed. The core operations of this display-mode revision were manually checked on macOS with Obsidian 1.15.1. This is not a claim that every environment or edge case has been tested.
 
 ## Usage
 
@@ -21,7 +21,7 @@ The plugin fits a rectangle 1.1 times the target width and height. Small targets
 
 ## Manual installation
 
-When distributed, place `main.js`, `manifest.json`, and `styles.css` in your Vault's `.obsidian/plugins/canvas-fullscreen/` folder and enable the plugin in Community plugins. Preparing this candidate does not install it automatically.
+For manual installation, place `main.js`, `manifest.json`, and `styles.css` in your Vault's `.obsidian/plugins/canvas-fullscreen/` folder and enable the plugin in Community plugins.
 
 Do not enable the older `canvas-fullscreen-trial` plugin at the same time. Migration from that trial requires your confirmation.
 
@@ -48,7 +48,7 @@ For a bug report, include your Obsidian version, operating system, steps to repr
 
 Please open an issue before implementing a pull request so the change can be discussed first.
 
-If maintenance ends, this will be stated in the README. Any removal or transfer obligations agreed to with a listing service will also be followed. This candidate has not yet been submitted or entered into such an agreement.
+If maintenance ends, this will be stated in the README. Any removal or transfer obligations agreed to with a listing service will also be followed.
 
 ## Development and tests
 
